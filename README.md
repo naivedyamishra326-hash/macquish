@@ -282,7 +282,7 @@ macquish/
 
 | Component | Source / Author | License / Redistribution Note |
 | --- | --- | --- |
-| **Macquish (formerly WacOS)** | `github.com/renzyxreal/WacOS` / `gitlab.com/renzyx/WacOS` | Compiled `build-71` package. |
+| **Macquish ** | https://github.com/naivedyamishra326-hash | Compiled `build-71` package. |
 | **Apple fonts, icons, sounds, SF Symbols** | Apple Inc. (`developer.apple.com/fonts`, `TIUCSIB/sfsymbols-svg`, `extratone/macOSsystemsounds`) | **Personal use only — do not redistribute.** Use `tools/baixar-apple.ps1` to download on the end-user PC instead of committing to public repos. |
 | **Sequoia icons** (`icones/sequoia/`) | VIN STAR (`vinstartheme.com`) | Explicitly marked **do not redistribute** in `icones/LEIA-ME.txt`. |
 | **MacTahoe icons** (`icones/tahoe/`) | `vinceliuice` | GPL-3.0 (per `icones/LEIA-ME.txt`). |
