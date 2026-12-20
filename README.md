@@ -1,4 +1,4 @@
-# Macquish (formerly WacOS) — `build-71`
+# Macquish — `build-71`
 
 A **macOS-style desktop shell, app suite, and customization package for Windows 11**, bringing the macOS Menu Bar, Dock, Spotlight, Launchpad, Mission Control, Dynamic Island/Notch, Liquid Glass visuals, macOS traffic-light window controls, 22 companion apps, and an optional macOS-style lock screen (`AuthUX`) — plus a custom one-click tuning script (`Apply-Macquish-Tweaks.cmd`).
 
