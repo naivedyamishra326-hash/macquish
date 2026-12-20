@@ -1,0 +1,20 @@
+# Non-redistributable Apple & third-party assets (personal use only)
+# Download fonts, alert sounds, and the Tahoe cursor locally via:
+#   powershell -ExecutionPolicy Bypass -File tools\baixar-apple.ps1 -Fontes fontes -Sons sons\mac -Cursor cursor
+fontes/
+sons/
+cursor/
+cursor-leopard/
+icones/sequoia/
+icones/simbolos/
+icones/bloqueio/
+icones/goldengate/
+icones/leopard/
+
+# Local runtime logs, backups, and OS clutter
+*.log
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
