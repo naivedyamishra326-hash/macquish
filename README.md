@@ -2,12 +2,7 @@
 
 A **macOS-style desktop shell, app suite, and customization package for Windows 11**, bringing the macOS Menu Bar, Dock, Spotlight, Launchpad, Mission Control, Dynamic Island/Notch, Liquid Glass visuals, macOS traffic-light window controls, 22 companion apps, and an optional macOS-style lock screen (`AuthUX`) — plus a custom one-click tuning script (`Apply-Macquish-Tweaks.cmd`).
 
-> **Package metadata (`bin/versao.txt`)**  
-> Build: `build-71` · Upstream commit: `c1007f1695f326739a1525ab99bde6c9f113f584` · Timestamp: `2026-12-16 05:08`  
-> Upstream releases: [github.com/renzyxreal/WacOS](https://github.com/renzyxreal/WacOS) (fallback mirror: [gitlab.com/renzyx/WacOS](https://gitlab.com/renzyx/WacOS))
 
-> **Important Redistribution Notice**  
-> As stated in `README.txt`, `icones/LEIA-ME.txt`, and `icones/simbolos/LEIA-ME.txt`, bundled Apple-owned assets (SF Pro/SF Mono fonts, SF Symbols, macOS icons, system sounds, cursors) and the VIN STAR Sequoia icon pack are for **personal use only** and should **not** be redistributed publicly. See [Licensing, Credits & Redistribution](#licensing-credits--redistribution) below.
 
 ---
 
